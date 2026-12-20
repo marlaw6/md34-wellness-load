@@ -3,6 +3,8 @@ message: "If you use this code, please cite the article."
 title: "Match Play, Training Load, and Next-Morning Fatigue and Muscle Soreness in One Women's Football Team (analysis code)"
 type: software
 license: MIT
+repository-code: "https://github.com/marlaw6/md34-wellness-load"
+doi: "10.5281/zenodo.25458704"
 authors:
   - family-names: "Krzyżostaniak"
     given-names: "Martyna"
