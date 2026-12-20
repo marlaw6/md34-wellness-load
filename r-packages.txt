@@ -1,0 +1,5 @@
+# R 4.5.2
+ordinal 2026.7-26
+lme4 2.1.0
+Matrix 1.7.4
+IRkernel (R kernel for Jupyter)

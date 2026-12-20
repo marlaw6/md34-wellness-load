@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article."
+title: "Match Play, Training Load, and Next-Morning Fatigue and Muscle Soreness in One Women's Football Team (analysis code)"
+type: software
+license: MIT
+authors:
+  - family-names: "Krzyżostaniak"
+    given-names: "Martyna"
+  - family-names: "Piłka"
+    given-names: "Tomasz"
+  - family-names: "Zając"
+    given-names: "Alicja"
+  - family-names: "Dziergas"
+    given-names: "Kaja"
+  - family-names: "Górecki"
+    given-names: "Tomasz"
+preferred-citation:
+  type: article
+  title: "Match Play, Training Load, and Next-Morning Fatigue and Muscle Soreness in One Women's Football Team"
+  journal: "Applied Sciences"
+  authors:
+    - family-names: "Krzyżostaniak"
+      given-names: "Martyna"
+    - family-names: "Piłka"
+      given-names: "Tomasz"
+    - family-names: "Zając"
+      given-names: "Alicja"
+    - family-names: "Dziergas"
+      given-names: "Kaja"
+    - family-names: "Górecki"
+      given-names: "Tomasz"

@@ -1,0 +1,15 @@
+# data and everything derived from it: never commit
+data/*
+!data/README.md
+intermediate/
+results_A/
+results_B/
+results_agreement/
+generated_figures/
+*.csv
+*.xlsx
+*.parquet
+report_*.txt
+.ipynb_checkpoints/
+__pycache__/
+.Rhistory
