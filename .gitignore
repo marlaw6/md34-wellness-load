@@ -9,6 +9,15 @@ generated_figures/
 *.csv
 *.xlsx
 *.parquet
+*.xls
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.feather
+*.rds
+*.RData
+*.zip
 report_*.txt
 .ipynb_checkpoints/
 __pycache__/

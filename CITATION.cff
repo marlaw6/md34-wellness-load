@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the article."
-title: "Match Play, Training Load, and Next-Morning Fatigue and Muscle Soreness in One Women's Football Team (analysis code)"
+title: "Beyond the Usual Load: Next-Morning Muscle Soreness Rises More Steeply at High Training Loads in Women's Football (analysis code)"
 type: software
 license: MIT
 repository-code: "https://github.com/marlaw6/md34-wellness-load"
-doi: "10.5281/zenodo.25458704"
+doi: "10.5281/zenodo.25458703"
 authors:
   - family-names: "Krzyżostaniak"
     given-names: "Martyna"
@@ -18,7 +18,7 @@ authors:
     given-names: "Tomasz"
 preferred-citation:
   type: article
-  title: "Match Play, Training Load, and Next-Morning Fatigue and Muscle Soreness in One Women's Football Team"
+  title: "Beyond the Usual Load: Next-Morning Muscle Soreness Rises More Steeply at High Training Loads in Women's Football"
   journal: "Applied Sciences"
   authors:
     - family-names: "Krzyżostaniak"
